@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand: #FF4E00; /* Vibrant Orange */
+  --color-surface: #121212;
+  --color-muted: rgba(255, 255, 255, 0.5);
+  --color-background: #050505;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  background-color: #050505;
+  color: #F5F5F5;
+}
+
+body {
+  @apply font-sans antialiased bg-[#050505] text-[#F5F5F5] selection:bg-brand selection:text-white;
+  margin: 0;
+}
+
+/* Glassmorphism Utility */
+.glass {
+  @apply bg-white/5 backdrop-blur-2xl border border-white/10;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #222;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF4E00;
+}
+
+@layer base {
+  * {
+    @apply border-white/5;
+  }
+}
+
